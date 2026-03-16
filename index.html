@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Algo que quiero preguntarte ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="luna"></div>
+
+    <div class="meteoritos">
+        <div class="meteorito"></div>
+        <div class="meteorito"></div>
+        <div class="meteorito"></div>
+        <div class="meteorito"></div>
+        <div class="meteorito"></div>
+        <div class="meteorito"></div>
+        <div class="meteorito"></div>
+        <div class="meteorito"></div>
+        <div class="meteorito"></div>
+        <div class="meteorito"></div>
+    </div>
+
+    <div class="corazones">
+        <div class="corazon">❤️</div>
+        <div class="corazon">💖</div>
+        <div class="corazon">💕</div>
+        <div class="corazon">💗</div>
+        <div class="corazon">💓</div>
+    </div>
+
+    <div class="app">
+        <h1>Hola 🌹</h1>
+
+        <p>Quería hacerte unas preguntas...</p>
+
+        <div class="progress">
+            <div id="barra"></div>
+        </div>
+
+        <form action="actions/guardar.php" method="POST">
+
+            <input type="text" name="nombre" placeholder="Tu nombre" required>
+
+            <h3>1. ¿Te parezco alguien interesante?</h3>
+            <select name="p1" required>
+                <option value="">Selecciona una opción</option>
+                <option>Sí mucho</option>
+                <option>Tal vez</option>
+                <option>No sé aún</option>
+            </select>
+
+            <h3>2. ¿Te gusta hablar conmigo?</h3>
+            <select name="p2" required>
+                <option value="">Selecciona una opción</option>
+                <option>Sí</option>
+                <option>Más o menos</option>
+                <option>No</option>
+            </select>
+
+            <h3>3. ¿Crees que podríamos llevarnos bien?</h3>
+            <select name="p3" required>
+                <option value="">Selecciona una opción</option>
+                <option>Sí</option>
+                <option>Tal vez</option>
+                <option>No</option>
+            </select>
+
+            <h3>4. ¿Te gustaría salir conmigo?</h3>
+            <select name="p4" required>
+                <option value="">Selecciona una opción</option>
+                <option>Sí</option>
+                <option>Tal vez</option>
+                <option>No</option>
+            </select>
+
+            <h3>5. ¿Te gusta mi forma de ser?</h3>
+            <select name="p5" required>
+                <option value="">Selecciona una opción</option>
+                <option>Sí</option>
+                <option>Más o menos</option>
+                <option>No</option>
+            </select>
+
+            <h3>6. ¿Te gustaría conocernos más?</h3>
+            <select name="p6" required>
+                <option value="">Selecciona una opción</option>
+                <option>Sí</option>
+                <option>Tal vez</option>
+                <option>No</option>
+            </select>
+
+            <h3>7. ¿Aceptarías una cita conmigo?</h3>
+            <select name="p7" required>
+                <option value="">Selecciona una opción</option>
+                <option>Sí</option>
+                <option>Tal vez</option>
+                <option>No</option>
+            </select>
+
+            <h3>8. ¿Crees que podríamos tener algo bonito?</h3>
+            <select name="p8" required>
+                <option value="">Selecciona una opción</option>
+                <option>Sí</option>
+                <option>Tal vez</option>
+                <option>No</option>
+            </select>
+
+            <h3>9. ¿Te gusta cuando te hago reír?</h3>
+            <select name="p9" required>
+                <option value="">Selecciona una opción</option>
+                <option>Sí</option>
+                <option>Más o menos</option>
+                <option>No</option>
+            </select>
+
+            <h3>10. ¿Qué piensas de mí?</h3>
+            <select name="p10" required>
+                <option value="">Selecciona una opción</option>
+                <option>Me gustas</option>
+                <option>Eres buena persona</option>
+                <option>No estoy segura</option>
+            </select>
+
+            <h3>Si quieres decir algo más:</h3>
+
+            <textarea name="mensaje"></textarea>
+
+            <br><br>
+
+            <button type="submit">Enviar respuestas ❤️</button>
+        </form>
+
+        <p style="text-align:center; margin-top: 25px; color: rgba(255,255,255,0.7);">
+            ¿Quieres ver las respuestas? <a href="admin/ver_respuestas.php" style="color:#ff85b3; text-decoration:none;">Ir a respuestas</a>
+        </p>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

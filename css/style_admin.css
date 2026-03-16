@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: Arial;
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: auto;
+}
+
+.galaxia {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(white 1px, transparent 1px);
+    background-size: 50px 50px;
+    animation: estrellas 120s linear infinite;
+}
+
+@keyframes estrellas {
+    from { background-position: 0 0; }
+    to { background-position: 1000px 1000px; }
+}
+
+.luna {
+    position: fixed;
+    top: 10%;
+    right: 10%;
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle at 30% 30%, #fff, #ccc);
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+    animation: lunaGlow 4s ease-in-out infinite alternate;
+}
+
+@keyframes lunaGlow {
+    from { box-shadow: 0 0 20px rgba(255, 255, 255, 0.5); }
+    to { box-shadow: 0 0 40px rgba(255, 255, 255, 0.8); }
+}
+
+.meteoritos {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.meteorito {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    animation: meteoritoFall 3s linear infinite;
+}
+
+.meteorito:nth-child(1) {
+    top: 10%;
+    left: 20%;
+    animation-delay: 0s;
+}
+
+.meteorito:nth-child(2) {
+    top: 20%;
+    left: 70%;
+    animation-delay: 1s;
+}
+
+.meteorito:nth-child(3) {
+    top: 30%;
+    left: 50%;
+    animation-delay: 2s;
+}
+
+@keyframes meteoritoFall {
+    0% {
+        transform: translateY(-100vh) translateX(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100vh) translateX(200px);
+        opacity: 0;
+    }
+}
+
+.app {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 800px;
+    max-height: 80vh;
+    overflow-y: auto;
+    z-index: 10;
+    position: relative;
+}
+
+.respuesta {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+.respuesta h2 {
+    color: #ff69b4;
+}
